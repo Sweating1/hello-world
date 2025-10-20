@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1760960030 source:d:\codeblocks\my project\chicken and duck\main.c
+	<stdio.h>
+	<stdlib.h>
+
